@@ -23,7 +23,7 @@
       },
       {
         "name": "instagram",
-        "url": "https://www.instagram.com/6832panjr/profilecard/?igsh=MWVpbXZhaXAwcHlsaw==",
+        "url": "https://www.instagram.com/6832panjr/",
         "className": "fa fa-instagram"
       },
       {
@@ -200,7 +200,6 @@
           "E-Commerce"
         ]
       },
-      
       {
         "title": "Stream X",
         "category": "React and Node.js web app backed by MongoDB.",
