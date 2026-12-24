@@ -1,0 +1,304 @@
+{
+  "main": {
+    "name": "Pankaj Kumar",
+    "description": "I build scalable web applications with React, Angular, Node.js and Spring Boot, with three years of hands-on experience.",
+    "image": "profilepic.jpg",
+    "bio": "I’m a Full Stack Developer with hands-on experience building web applications using Angular and React on the frontend, and Node.js, Express.js, and Spring Boot on the backend. I enjoy solving problems, learning new technologies, and building reliable, user-friendly applications that solve real-world problems.",
+    "contactmessage": "Hiring for a MERN or Java role? I would be glad to hear from you.",
+    "github": "https://github.com/Pankajjr12?tab=repositories",
+    "project": "https://drive.google.com/file/d/1M_sORWBjUqSagUee0CYk4AtRmDr4P58Z/view?usp=sharing",
+    "address": {
+      "street": "Near Ravidas Gurdwara Allahabad",
+      "city": "Hoshiarpur",
+      "state": "Punjab",
+      "zip": "146001"
+    },
+    "website": "",
+    "resumedownload": "https://drive.google.com/file/d/177o_XMJR_EHTfyjRDPehqBk9e80lDUW-/view?usp=sharing",
+    "social": [
+      {
+        "name": "linkedin",
+        "url": "https://www.linkedin.com/in/pankaj-kumar-7636b4286/",
+        "className": "fa fa-linkedin"
+      },
+      {
+        "name": "instagram",
+        "url": "https://www.instagram.com/6832panjr/profilecard/?igsh=MWVpbXZhaXAwcHlsaw==",
+        "className": "fa fa-instagram"
+      },
+      {
+        "name": "github",
+        "url": "https://github.com/Pankajjr12",
+        "className": "fa fa-github"
+      }
+    ],
+    "role": "Full Stack Developer · MERN & Java",
+    "availability": "Open to Full Stack Developer roles",
+    "email": "",
+    "highlights": [
+      {
+        "label": "Frontend",
+        "value": "React, Angular, Next.js"
+      },
+      {
+        "label": "Backend",
+        "value": "Spring Boot, Node.js, Express.js, NestJS"
+      },
+      {
+        "label": "Data & DevOps",
+        "value": "MongoDB, PostgreSQL, Redis, Docker, AWS, My SQL"
+      },
+      {
+        "label": "Previously",
+        "value": "Tata Consultancy Services"
+      }
+    ]
+  },
+  "resume": {
+    "education": [
+      {
+        "school": "Punjab University",
+        "degree": "Masters of Computer Applications",
+        "graduated": "2021 Graduated",
+        "description": "Gained skills in data structures and algorithms, Java programming, problem solving and web technologies."
+      },
+      {
+        "school": "Government College",
+        "degree": "Bachelor of Computer Applications",
+        "graduated": "2017 Graduated",
+        "description": "Gained skills in English communication, presentation and problem solving."
+      }
+    ],
+    "work": [
+      {
+        "company": "Self-Employed / Independent Projects",
+        "title": "Full Stack Developer",
+        "years": "Nov 2025 – Present",
+        "tech": "Java, Spring Boot, Node.js, Angular, React, MongoDB, PostgreSQL, Redis, Docker, AWS",
+        "description": "Designing and developing scalable full-stack web applications with a focus on microservices architecture and real-time systems. Built multi-role platforms including a real-time food ordering system and a photo-sharing application. Implemented REST APIs, JWT authentication, caching strategies, and optimized database performance. Strengthening system design and problem-solving skills through continuous upskilling and hands-on development. Continually learning LLM APIs, RAG and vector search."
+      },
+      {
+        "company": "Blueberry Groups",
+        "title": "MERN Developer - Backend/Frontend",
+        "years": "June 2025 - Nov 2025",
+        "tech": "Angular latest, Node.js, MySQL, GitLab, Microservices, Problem Solving, Team Work.",
+        "description": "Worked at Blueberry Groups on the company internal website handling HRMS, Employee Attendance & Leaves, Course Assignments, and related modules. Involved in both application design and backend development, ensuring seamless functionality and data management across multiple modules and workflows."
+      },
+      {
+        "company": "Tata Consultancy Services",
+        "title": "Java Developer - Backend/Frontend",
+        "years": "February 2022 - October 2024",
+        "tech": "Angular, React.js, SpringBoot Microservices, Hibernate, Java, Node.js, MySQL, AWS, Problem Solving",
+        "description": "Developed applications using React for frontend and Spring Boot for backend, contributing to a project related to Transport for London (TFL) services. Worked on several modules of LARA, an application that monitors tasks related to road accidents, generates appeals based on specific incidents, and facilitates submission of those appeals to the court."
+      },
+      {
+        "company": "Edureka",
+        "title": "Online MERN Stack Internship",
+        "years": "August 2021 - February 2022",
+        "description": "During my internship, I gained comprehensive knowledge and hands-on experience in various modern web development technologies and frameworks. Developed dynamic web applications using React.js. Learned about building server-side applications with Node.js. Implemented and managed databases using MongoDB."
+      }
+    ],
+    "skillGroups": [
+      {
+        "title": "Frontend",
+        "items": [
+          "React.js",
+          "Angular",
+          "Next.js",
+          "HTML/CSS"
+        ]
+      },
+      {
+        "title": "Backend",
+        "items": [
+          "Java",
+          "Spring Boot",
+          "Node.js",
+          "NestJS",
+          "Express.js",
+          "Microservices",
+          "REST APIs",
+          "JWT"
+        ]
+      },
+      {
+        "title": "Databases",
+        "items": [
+          "MongoDB",
+          "PostgreSQL",
+          "MySQL",
+          "Redis"
+        ]
+      },
+      {
+        "title": "DevOps & Cloud",
+        "items": [
+          "Docker",
+          "Kubernetes",
+          "CI/CD",
+          "AWS"
+        ]
+      }
+    ]
+  },
+  "portfolio": {
+    "projects": [
+      {
+        "title": "Fastly Food",
+        "category": "Full-stack food delivery platform featuring three dedicated roles: User, Seller, and Delivery Partner. Includes food browsing, order management, seller dashboards, map integration, and real-time delivery tracking to help users track their orders from restaurant to doorstep.",
+        "image": "fastly.png",
+        "url": "https://pankaj-jr-fastly-food.onrender.com/",
+        "tags": [
+          "React",
+          "Node.js",
+          "Express.js",
+          "MongoDB",
+          "Maps Integration",
+          "Real-Time Tracking",
+          "Role-Based Access",
+          "Food Delivery"
+        ]
+      },
+      {
+        "title": "KnowHub AI",
+        "category": "AI-powered knowledge management platform featuring document upload, intelligent document processing, semantic search, and context-aware question answering using Retrieval-Augmented Generation (RAG). Built with Node.js, React, PostgreSQL, and Ollama.",
+        "image": "dashboard.png",
+        "url": "https://knowhub-ai.vercel.app/dashboard",
+        "tags": [
+          "React",
+          "Node.js",
+          "Express.js",
+          "PostgreSQL",
+          "RAG",
+          "Ollama",
+          "AI"
+        ]
+      },
+      {
+        "title": "Chat Post App",
+        "category": "Chat and posting app with real-time features.",
+        "image": "pro1.jpg",
+        "url": "https://rocket-chat-app-pankaj-studio.onrender.com/",
+        "tags": [
+          "React",
+          "Node.js",
+          "MongoDB",
+          "Socket.IO"
+        ]
+      },
+      {
+        "title": "QuickLi - My Store",
+        "category": "Full-stack e-commerce application built with Angular and Node.js, featuring a modular frontend architecture, product management, online shopping experience, and MongoDB database integration. Designed for a seamless and user-friendly shopping experience.",
+        "image": "quick.png",
+        "url": "https://quick-li-my-store.vercel.app/",
+        "tags": [
+          "Angular",
+          "Node.js",
+          "Express.js",
+          "MongoDB",
+          "REST API",
+          "E-Commerce"
+        ]
+      },
+      
+      {
+        "title": "Stream X",
+        "category": "React and Node.js web app backed by MongoDB.",
+        "image": "avg.png",
+        "url": "https://stream-x-web-app.vercel.app/",
+        "tags": [
+          "React",
+          "Node.js",
+          "MongoDB"
+        ]
+      },
+      {
+        "title": "Snap Nest",
+        "category": "Photo-sharing application.",
+        "image": "snap.png",
+        "url": "https://snapnest-frontend.vercel.app/",
+        "tags": [
+          "React",
+          "Node.js",
+          "MongoDB"
+        ]
+      },
+      {
+        "title": "Prime Game Store",
+        "category": "Game store with a React frontend and Spring Boot API.",
+        "image": "prime.jpg",
+        "url": "https://frontend-prime-games.vercel.app/",
+        "tags": [
+          "React",
+          "Spring Boot",
+          "PostgreSQL"
+        ]
+      },
+      {
+        "title": "Blog App",
+        "category": "Blog platform with RabbitMQ messaging between services and Redis caching.",
+        "image": "blog.png",
+        "url": "https://blog-frontend-eight-wine.vercel.app/blogs",
+        "tags": [
+          "Next.js",
+          "Node.js",
+          "RabbitMQ",
+          "Redis"
+        ]
+      },
+      {
+        "title": "WebFlix",
+        "category": "Angular frontend, Spring Boot API and PostgreSQL, deployed on Render and Vercel.",
+        "image": "wefs.png",
+        "url": "https://web-flix-frontend.vercel.app/",
+        "tags": [
+          "Angular",
+          "Spring Boot",
+          "PostgreSQL"
+        ]
+      },
+      {
+        "title": "Social Verse",
+        "category": "React app using a Spring Boot API with MySQL.",
+        "image": "verse.png",
+        "url": "https://www.youtube.com/watch?v=uc7VsjVd3Aw&t=9s",
+        "tags": [
+          "React",
+          "Spring Boot",
+          "MySQL"
+        ]
+      },
+      {
+        "title": "Landing Page (Next.js)",
+        "category": "Responsive animated landing page.",
+        "image": "land.png",
+        "url": "https://pankaj-gaming-store-landing-page-ne.vercel.app/",
+        "tags": [
+          "Next.js",
+          "Framer Motion"
+        ]
+      },
+      {
+        "title": "Food Express",
+        "category": "Food app using MongoDB and Firebase.",
+        "image": "image1.jpg",
+        "url": "https://food-app-bf653.web.app/",
+        "tags": [
+          "React",
+          "Node.js",
+          "Firebase"
+        ]
+      },
+      {
+        "title": "Marvel Verse",
+        "category": "Android app following MVVM architecture.",
+        "image": "marvel.jpg",
+        "url": "https://drive.google.com/file/d/1-BzWqVTp0wgXsG5AyYPU8XWWTeNrYAwp/view",
+        "tags": [
+          "Kotlin",
+          "Android"
+        ]
+      }
+    ]
+  }
+}
