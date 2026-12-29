@@ -1,8 +1,8 @@
 {
   "main": {
     "name": "Pankaj Kumar",
-    "description": "I build scalable web applications with React, Angular, Node.js and Spring Boot, with three years of hands-on experience.",
-    "image": "profilepic.jpg",
+    "description": "I build scalable, high-performance web applications using React, Angular, Node.js, and Spring Boot, bringing 3 years of hands-on development experience. I leverage modern AI-powered tools and emerging technologies to develop intelligent, efficient, and future-ready digital solutions.",
+    "image": "proPic.png",
     "bio": "I’m a Full Stack Developer with hands-on experience building web applications using Angular and React on the frontend, and Node.js, Express.js, and Spring Boot on the backend. I enjoy solving problems, learning new technologies, and building reliable, user-friendly applications that solve real-world problems.",
     "contactmessage": "Hiring for a MERN or Java role? I would be glad to hear from you.",
     "github": "https://github.com/Pankajjr12?tab=repositories",
@@ -74,14 +74,14 @@
         "company": "Self-Employed / Independent Projects",
         "title": "Full Stack Developer",
         "years": "Nov 2025 – Present",
-        "tech": "Java, Spring Boot, Node.js, Angular, React, MongoDB, PostgreSQL, Redis, Docker, AWS",
+        "tech": "Next.js, NestJS, Spring Boot Microservices, Angular, React, MongoDB, PostgreSQL, Redis, Docker, AWS, LLM API Integration, RAG pipelines.",
         "description": "Designing and developing scalable full-stack web applications with a focus on microservices architecture and real-time systems. Built multi-role platforms including a real-time food ordering system and a photo-sharing application. Implemented REST APIs, JWT authentication, caching strategies, and optimized database performance. Strengthening system design and problem-solving skills through continuous upskilling and hands-on development. Continually learning LLM APIs, RAG and vector search."
       },
       {
         "company": "Blueberry Groups",
         "title": "MERN Developer - Backend/Frontend",
         "years": "June 2025 - Nov 2025",
-        "tech": "Angular latest, Node.js, MySQL, GitLab, Microservices, Problem Solving, Team Work.",
+        "tech": "React.js, Node.js, MySQL, GitLab, Microservices, Problem Solving, Team Work.",
         "description": "Worked at Blueberry Groups on the company internal website handling HRMS, Employee Attendance & Leaves, Course Assignments, and related modules. Involved in both application design and backend development, ensuring seamless functionality and data management across multiple modules and workflows."
       },
       {
@@ -138,11 +138,44 @@
           "CI/CD",
           "AWS"
         ]
+      },
+      {
+        "title": "AI & Emerging Technologies",
+        "items": [
+          "Generative AI",
+          "Prompt Engineering",
+          "AI-Powered Development",
+          "LLM Integration",
+          "AI API Integration",
+          "GitHub Copilot",
+          "Cursor AI"
+        ]
       }
     ]
   },
   "portfolio": {
     "projects": [
+
+      {
+        "title": "CINPLEX",
+        "category": "Full-stack AI-powered movie streaming platform featuring dedicated User and Admin experiences. Includes movie discovery, detailed movie pages, trailers, favorites, watchlists, user reviews and ratings, watch history, and a secure authentication system. Features an admin dashboard for movie, user, and content management, Cloudinary media integration, and Redis-powered caching for a smooth streaming experience.",
+        "image": "cinplex.png",
+        "url": "https://cinema-ai-gamma.vercel.app/",
+        "tags": [
+          "Next.js",
+          "React",
+          "NestJS",
+          "TypeScript",
+          "PostgreSQL",
+          "Drizzle ORM",
+          "Redis",
+          "JWT Authentication",
+          "Role-Based Access",
+          "Cloudinary",
+          "Movie Streaming",
+          "Admin Dashboard"
+        ]
+      },
       {
         "title": "Fastly Food",
         "category": "Full-stack food delivery platform featuring three dedicated roles: User, Seller, and Delivery Partner. Includes food browsing, order management, seller dashboards, map integration, and real-time delivery tracking to help users track their orders from restaurant to doorstep.",

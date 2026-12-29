@@ -143,3 +143,89 @@ h2.sub { margin-top: 64px; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+
+
+
+/* Improved particle background */
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.particles-layer {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.hero-grid {
+  position: relative;
+  z-index: 1;
+}
+
+/* Premium navigation */
+.nav {
+  backdrop-filter: blur(16px);
+  background: rgba(11, 16, 32, 0.94);
+}
+
+.nav-links a {
+  transition: color 0.25s ease;
+}
+
+.nav-links a:hover {
+  color: var(--lime);
+}
+
+/* Hero animations */
+.hero-content {
+  animation: heroFadeUp 0.8s ease both;
+}
+
+.hero-side {
+  animation: heroFadeUp 1s ease both;
+}
+
+.photo {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.photo:hover {
+  transform: scale(1.04);
+  box-shadow: 0 0 35px #c8f56045;
+}
+
+.stack-card {
+  backdrop-filter: blur(14px);
+  transition: border-color 0.3s ease;
+}
+
+.stack-card:hover {
+  border-color: #c8f56066;
+}
+
+@keyframes heroFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-content,
+  .hero-side {
+    animation: none;
+  }
+
+  .photo {
+    transition: none;
+  }
+}
